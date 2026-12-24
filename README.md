@@ -76,6 +76,10 @@ It is ready. Production is not.
 **Why?**
 `NO PROBLEMO` is how you write `true`. What more reason do you need?
 
+## License
+
+[MIT](LICENSE). Take it, change it, sell it. If it breaks, `TALK TO THE HAND`.
+
 ---
 
 `YOU HAVE BEEN TERMINATED`

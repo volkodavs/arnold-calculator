@@ -1,5 +1,7 @@
 # 🕶️ THE CALCULATOR-NATOR
 
+![Cartoon Arnold with a calculator for a chest strains over 1 + 1, gets 2, flexes and says: Hasta la vista, baby.](calculator-nator.gif)
+
 > *"Hasta la vista, baby."*
 > — this calculator, every time you press 0
 
